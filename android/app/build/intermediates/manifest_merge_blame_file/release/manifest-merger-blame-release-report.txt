@@ -1,0 +1,111 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.exploreuncharted"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES" />
+11-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:3:5-76
+11-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:3:22-73
+12    <uses-permission
+12-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:4:5-107
+13        android:name="android.permission.READ_EXTERNAL_STORAGE"
+13-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:4:22-77
+14        android:maxSdkVersion="32" />
+14-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:4:78-104
+15    <uses-permission android:name="android.permission.ACCESS_MEDIA_LOCATION" />
+15-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:5:5-80
+15-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:5:22-77
+16    <uses-permission android:name="android.permission.INTERNET" />
+16-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:6:5-67
+16-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:6:22-64
+17
+18    <permission
+18-->[androidx.core:core:1.9.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:22:5-24:47
+19        android:name="com.exploreuncharted.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+19-->[androidx.core:core:1.9.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:23:9-81
+20        android:protectionLevel="signature" />
+20-->[androidx.core:core:1.9.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:24:9-44
+21
+22    <uses-permission android:name="com.exploreuncharted.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+22-->[androidx.core:core:1.9.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:26:5-97
+22-->[androidx.core:core:1.9.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:26:22-94
+23
+24    <application
+24-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:8:5-27:19
+25        android:name="com.exploreuncharted.MainApplication"
+25-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:9:7-38
+26        android:allowBackup="false"
+26-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:13:7-34
+27        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+27-->[androidx.core:core:1.9.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/13659b94c66de92d98d7f8af61234b95/transformed/core-1.9.0/AndroidManifest.xml:28:18-86
+28        android:extractNativeLibs="false"
+29        android:icon="@mipmap/ic_launcher"
+29-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:11:7-41
+30        android:label="@string/app_name"
+30-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:10:7-39
+31        android:roundIcon="@mipmap/ic_launcher_round"
+31-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:12:7-52
+32        android:theme="@style/AppTheme" >
+32-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:14:7-38
+33        <activity
+33-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:15:7-26:18
+34            android:name="com.exploreuncharted.MainActivity"
+34-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:16:9-37
+35            android:configChanges="keyboard|keyboardHidden|orientation|screenLayout|screenSize|smallestScreenSize|uiMode"
+35-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:18:9-118
+36            android:exported="true"
+36-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:21:9-32
+37            android:label="@string/app_name"
+37-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:17:9-41
+38            android:launchMode="singleTask"
+38-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:19:9-40
+39            android:windowSoftInputMode="adjustResize" >
+39-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:20:9-51
+40            <intent-filter>
+40-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:22:9-25:25
+41                <action android:name="android.intent.action.MAIN" />
+41-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:23:13-65
+41-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:23:21-62
+42
+43                <category android:name="android.intent.category.LAUNCHER" />
+43-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:24:13-73
+43-->/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/src/main/AndroidManifest.xml:24:23-70
+44            </intent-filter>
+45        </activity>
+46
+47        <provider
+47-->[androidx.emoji2:emoji2:1.2.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+48            android:name="androidx.startup.InitializationProvider"
+48-->[androidx.emoji2:emoji2:1.2.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:25:13-67
+49            android:authorities="com.exploreuncharted.androidx-startup"
+49-->[androidx.emoji2:emoji2:1.2.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:26:13-68
+50            android:exported="false" >
+50-->[androidx.emoji2:emoji2:1.2.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:27:13-37
+51            <meta-data
+51-->[androidx.emoji2:emoji2:1.2.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+52                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+52-->[androidx.emoji2:emoji2:1.2.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:30:17-75
+53                android:value="androidx.startup" />
+53-->[androidx.emoji2:emoji2:1.2.0] /Users/preetamahuja9211/.gradle/caches/transforms-3/faa3592d2fc203d6c74b9a5f601058a1/transformed/jetified-emoji2-1.2.0/AndroidManifest.xml:31:17-49
+54            <meta-data
+54-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/preetamahuja9211/.gradle/caches/transforms-3/71b91ea8216105cda74b0317da307340/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+55                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+55-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/preetamahuja9211/.gradle/caches/transforms-3/71b91ea8216105cda74b0317da307340/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+56                android:value="androidx.startup" />
+56-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/preetamahuja9211/.gradle/caches/transforms-3/71b91ea8216105cda74b0317da307340/transformed/jetified-lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+57        </provider>
+58
+59        <meta-data
+59-->[com.facebook.soloader:soloader:0.10.5] /Users/preetamahuja9211/.gradle/caches/transforms-3/03d018e18e7118763cc731de8f689ba0/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:12:9-14:37
+60            android:name="com.facebook.soloader.enabled"
+60-->[com.facebook.soloader:soloader:0.10.5] /Users/preetamahuja9211/.gradle/caches/transforms-3/03d018e18e7118763cc731de8f689ba0/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:13:13-57
+61            android:value="false" />
+61-->[com.facebook.soloader:soloader:0.10.5] /Users/preetamahuja9211/.gradle/caches/transforms-3/03d018e18e7118763cc731de8f689ba0/transformed/jetified-soloader-0.10.5/AndroidManifest.xml:14:13-34
+62    </application>
+63
+64</manifest>

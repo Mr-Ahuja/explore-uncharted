@@ -1,0 +1,7 @@
+#Thu Feb 19 16:39:38 IST 2026
+base.1=/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/build/intermediates/dex/release/mergeDexRelease/classes2.dex
+path.1=classes2.dex
+base.0=/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app/build/intermediates/dex/release/mergeDexRelease/classes.dex
+renamed.1=classes2.dex
+renamed.0=classes.dex
+path.0=classes.dex

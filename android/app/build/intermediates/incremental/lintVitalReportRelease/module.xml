@@ -1,0 +1,19 @@
+<lint-module
+    format="1"
+    dir="/Users/preetamahuja9211/.openclaw/workspace/explore-uncharted/android/app"
+    name=":app"
+    type="APP"
+    maven="ExploreUncharted:app:"
+    agpVersion="8.1.1"
+    buildFolder="build"
+    bootClassPath="/Users/preetamahuja9211/Library/Android/sdk/platforms/android-34/android.jar:/Users/preetamahuja9211/Library/Android/sdk/build-tools/34.0.0/core-lambda-stubs.jar"
+    javaSourceLevel="17"
+    compileTarget="android-34"
+    neverShrinking="true">
+  <lintOptions
+      abortOnError="true"
+      absolutePaths="true"
+      checkReleaseBuilds="true"
+      explainIssues="true"/>
+  <variant name="release"/>
+</lint-module>
